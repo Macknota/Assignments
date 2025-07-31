@@ -1,0 +1,14 @@
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\bin\Debug\net8.0\Ass06.exe
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\bin\Debug\net8.0\Ass06.deps.json
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\bin\Debug\net8.0\Ass06.runtimeconfig.json
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\bin\Debug\net8.0\Ass06.dll
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\bin\Debug\net8.0\Ass06.pdb
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.dll
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\refint\Ass06.dll
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.pdb
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\Ass06.genruntimeconfig.cache
+D:\Colleage\.net course\03 C#\Projects\Ass06\Ass06\obj\Debug\net8.0\ref\Ass06.dll
