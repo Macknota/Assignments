@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|d:\\colleage\\.net course\\03 c#\\projects\\oopass01\\oopass01\\hiring date.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|solutionrelative:oopass01\\hiring date.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|d:\\colleage\\.net course\\03 c#\\projects\\oopass01\\oopass01\\employees .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|solutionrelative:oopass01\\employees .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|d:\\colleage\\.net course\\03 c#\\projects\\oopass01\\oopass01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD19ECE9-A15E-4101-886F-A345059EBDB2}|OOPAss01\\OOPAss01.csproj|solutionrelative:oopass01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Hiring Date.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Hiring Date.cs",
+              "RelativeDocumentMoniker": "OOPAss01\\Hiring Date.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Hiring Date.cs",
+              "RelativeToolTip": "OOPAss01\\Hiring Date.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwCgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T10:46:17.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employees .cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Employees .cs",
+              "RelativeDocumentMoniker": "OOPAss01\\Employees .cs",
+              "ToolTip": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Employees .cs",
+              "RelativeToolTip": "OOPAss01\\Employees .cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvz4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:46:32.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Program.cs",
+              "RelativeDocumentMoniker": "OOPAss01\\Program.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\03 C#\\Projects\\OOPAss01\\OOPAss01\\Program.cs",
+              "RelativeToolTip": "OOPAss01\\Program.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAowI0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:44:04.569Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
