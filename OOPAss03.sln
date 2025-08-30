@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOPAss03", "OOPAss03\OOPAss03.csproj", "{9AF3F4F0-60B6-4A04-B633-FB8C3319CC94}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AF3F4F0-60B6-4A04-B633-FB8C3319CC94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AF3F4F0-60B6-4A04-B633-FB8C3319CC94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AF3F4F0-60B6-4A04-B633-FB8C3319CC94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AF3F4F0-60B6-4A04-B633-FB8C3319CC94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DE5670E-4BF3-40C3-BCB9-BBEE1F6DDFF8}
+	EndGlobalSection
+EndGlobal

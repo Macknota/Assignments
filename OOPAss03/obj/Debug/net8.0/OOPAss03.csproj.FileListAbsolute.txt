@@ -1,0 +1,14 @@
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\bin\Debug\net8.0\OOPAss03.exe
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\bin\Debug\net8.0\OOPAss03.deps.json
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\bin\Debug\net8.0\OOPAss03.runtimeconfig.json
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\bin\Debug\net8.0\OOPAss03.dll
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\bin\Debug\net8.0\OOPAss03.pdb
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.dll
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\refint\OOPAss03.dll
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.pdb
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\OOPAss03.genruntimeconfig.cache
+D:\Colleage\.net course\03 C#\Projects\OOPAss03\OOPAss03\obj\Debug\net8.0\ref\OOPAss03.dll
