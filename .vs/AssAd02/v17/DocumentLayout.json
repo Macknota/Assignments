@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleage\\.net course\\03 C#\\Projects\\AssAd02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14B5D7CB-C393-486F-9E3C-F5CA68994386}|AssAd02\\AssAd02.csproj|d:\\colleage\\.net course\\03 c#\\projects\\assad02\\assad02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B5D7CB-C393-486F-9E3C-F5CA68994386}|AssAd02\\AssAd02.csproj|solutionrelative:assad02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B5D7CB-C393-486F-9E3C-F5CA68994386}|AssAd02\\AssAd02.csproj|d:\\colleage\\.net course\\03 c#\\projects\\assad02\\assad02\\fixedsizelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B5D7CB-C393-486F-9E3C-F5CA68994386}|AssAd02\\AssAd02.csproj|solutionrelative:assad02\\fixedsizelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FixedSizeList.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\03 C#\\Projects\\AssAd02\\AssAd02\\FixedSizeList.cs",
+              "RelativeDocumentMoniker": "AssAd02\\FixedSizeList.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\03 C#\\Projects\\AssAd02\\AssAd02\\FixedSizeList.cs",
+              "RelativeToolTip": "AssAd02\\FixedSizeList.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:06:56.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\03 C#\\Projects\\AssAd02\\AssAd02\\Program.cs",
+              "RelativeDocumentMoniker": "AssAd02\\Program.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\03 C#\\Projects\\AssAd02\\AssAd02\\Program.cs",
+              "RelativeToolTip": "AssAd02\\Program.cs",
+              "ViewState": "AgIAAG0BAAAAAAAAAAAiwHwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T23:17:06.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
