@@ -1,0 +1,14 @@
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\bin\Debug\net8.0\AssAd04.exe
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\bin\Debug\net8.0\AssAd04.deps.json
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\bin\Debug\net8.0\AssAd04.runtimeconfig.json
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\bin\Debug\net8.0\AssAd04.dll
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\bin\Debug\net8.0\AssAd04.pdb
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.dll
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\refint\AssAd04.dll
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.pdb
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\AssAd04.genruntimeconfig.cache
+D:\Colleage\.net course\03 C#\Projects\AssAd04\AssAd04\obj\Debug\net8.0\ref\AssAd04.dll
