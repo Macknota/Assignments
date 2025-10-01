@@ -1,0 +1,14 @@
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\bin\Debug\net8.0\AssLINQ02.exe
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\bin\Debug\net8.0\AssLINQ02.deps.json
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\bin\Debug\net8.0\AssLINQ02.runtimeconfig.json
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\bin\Debug\net8.0\AssLINQ02.dll
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\bin\Debug\net8.0\AssLINQ02.pdb
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.dll
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\refint\AssLINQ02.dll
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.pdb
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\AssLINQ02.genruntimeconfig.cache
+D:\Colleage\.net course\03 C#\Projects\AssLINQ02\AssLINQ02\obj\Debug\net8.0\ref\AssLINQ02.dll
