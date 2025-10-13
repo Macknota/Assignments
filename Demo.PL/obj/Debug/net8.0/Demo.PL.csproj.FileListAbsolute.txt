@@ -1,0 +1,117 @@
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\appsettings.Development.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\appsettings.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.staticwebassets.runtime.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.staticwebassets.endpoints.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.exe
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.deps.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.runtimeconfig.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.dll
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\bin\Debug\net8.0\Demo.PL.pdb
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.AssemblyInfoInputs.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.AssemblyInfo.cs
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.csproj.CoreCompileInputs.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.MvcApplicationPartsAssemblyInfo.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.RazorAssemblyInfo.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.RazorAssemblyInfo.cs
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\scopedcss\bundle\Demo.PL.styles.css
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\scopedcss\projectbundle\Demo.PL.bundle.scp.css
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\staticwebassets.build.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\staticwebassets.development.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.dll
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\refint\Demo.PL.dll
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.pdb
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\Demo.PL.genruntimeconfig.cache
+E:\Route (FullStack .Net)\MVC Coding Session\Demo.Session03MVC\Demo.PL\obj\Debug\net8.0\ref\Demo.PL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\appsettings.Development.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\appsettings.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.staticwebassets.runtime.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.staticwebassets.endpoints.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.exe
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.deps.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.runtimeconfig.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.PL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Azure.Core.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Azure.Identity.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.ClientModel.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.BLL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.DAL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.BLL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\bin\Debug\net8.0\Demo.DAL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.csproj.AssemblyReference.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.MvcApplicationPartsAssemblyInfo.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.RazorAssemblyInfo.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.RazorAssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\scopedcss\bundle\Demo.PL.styles.css
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\scopedcss\projectbundle\Demo.PL.bundle.scp.css
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\staticwebassets.build.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\staticwebassets.development.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.csproj.Up2Date
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\refint\Demo.PL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\Demo.PL.genruntimeconfig.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.PL\obj\Debug\net8.0\ref\Demo.PL.dll

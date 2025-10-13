@@ -1,0 +1,12 @@
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\bin\Debug\net8.0\Demo.DAL.deps.json
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\bin\Debug\net8.0\Demo.DAL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\bin\Debug\net8.0\Demo.DAL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.csproj.AssemblyReference.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.AssemblyInfoInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.AssemblyInfo.cs
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.csproj.CoreCompileInputs.cache
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\refint\Demo.DAL.dll
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\Demo.DAL.pdb
+D:\Colleage\.net course\03 C#\Projects\AssMVC02\Demo.DAL\obj\Debug\net8.0\ref\Demo.DAL.dll
