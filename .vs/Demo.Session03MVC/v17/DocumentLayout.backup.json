@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pl\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pl\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pll\\services\\classes\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|solutionrelative:demo.pll\\services\\classes\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pll\\mappingprofiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|solutionrelative:demo.pll\\mappingprofiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pll\\dtos\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|solutionrelative:demo.pll\\dtos\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38145024-F0A9-4661-8A5F-BE5B8476838E}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|d:\\colleage\\.net course\\mvc ass\\demosession-mvc06-main\\demosession-mvc06-main\\demo.pll\\projectreferece.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9907C47E-596D-4CE8-A2E7-6A6D5AA33150}|Demo.PLL\\Demo.BLL.csproj|solutionrelative:demo.pll\\projectreferece.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Demo.PL\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T23:06:47.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Demo.PL\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T23:06:36.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\DTOs\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "Demo.PLL\\DTOs\\EmployeeDtos\\EmployeeDto.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\DTOs\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeToolTip": "Demo.PLL\\DTOs\\EmployeeDtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:46:30.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectReferece.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\ProjectReferece.cs",
+              "RelativeDocumentMoniker": "Demo.PLL\\ProjectReferece.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\ProjectReferece.cs",
+              "RelativeToolTip": "Demo.PLL\\ProjectReferece.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:30:26.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Program.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Program.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PL\\Program.cs",
+              "RelativeToolTip": "Demo.PL\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:24:59.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\MappingProfiles\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "Demo.PLL\\MappingProfiles\\MappingProfiles.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\MappingProfiles\\MappingProfiles.cs",
+              "RelativeToolTip": "Demo.PLL\\MappingProfiles\\MappingProfiles.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:21:39.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeServices.cs",
+              "DocumentMoniker": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\Services\\Classes\\EmployeeServices.cs",
+              "RelativeDocumentMoniker": "Demo.PLL\\Services\\Classes\\EmployeeServices.cs",
+              "ToolTip": "D:\\Colleage\\.net course\\MVC Ass\\DemoSession-MVC06-main\\DemoSession-MVC06-main\\Demo.PLL\\Services\\Classes\\EmployeeServices.cs",
+              "RelativeToolTip": "Demo.PLL\\Services\\Classes\\EmployeeServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:08:21.136Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
